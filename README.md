@@ -1,6 +1,6 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="pictures/arbor-icon-dark.png"><img src="pictures/arbor-icon.png" width="100" alt="Arbor's icon: a leaf on a curling vine"></picture></p>
 <h1 align="center">Arbor</h1>
-<p align="center"><a href="https://arborcurator.com/"><strong>Try it at arborcurator.com</strong></a><br>For iPhone, iPad, Mac and Android, in English and Spanish.</p>
+<p align="center"><a href="https://arborcurator.com/"><strong>Try it at arborcurator.com</strong></a><br>For iPhone, iPad, Mac and Android, in English and Spanish.<br><a href="README.es.md">Español</a></p>
 
 <p align="center"><a href="https://github.com/arborforest/arbor/blob/main/video/meet-arbor.mp4"><img src="video/meet-arbor.webp" width="100%" alt="Meet Arbor, a short silent video: pictures go in with names like IMG_4401, and come out named and filed in Kitchen and Bathroom"></a></p>
 
