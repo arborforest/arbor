@@ -33,9 +33,12 @@ It's free for up to 500 pictures on one device, and that includes the sorting, n
 
 ## Want to try it?
 
-It's not in the app stores yet, but you can use it right now. Go to [arborcurator.com](https://arborcurator.com/) and press **Get early access**. Plus is included until a month after release.
+You can get Arbor early, right now. It's coming to the App Store within a few weeks, but you don't have to wait for that. Go to [arborcurator.com](https://arborcurator.com/), press **Get early access**, and pick Apple or Android.
 
-You'll need iOS 26 or later on your iPhone or iPad, macOS Tahoe 26.5 or later on your Mac, or Android 7 or later. There's no Windows version yet.
+- **iPhone, iPad or Mac:** You get the app through TestFlight, which is Apple's own app for trying apps before they come out. The website gives you the link, and Apple walks you through the rest. You'll need iOS 26 or iPadOS 26 or later, or macOS Tahoe 26.5 or later on a Mac.
+- **Android phone or tablet:** You get the app through Google Play. Put in the Gmail you use for Google Play, and you'll get an email with your link. You'll need Android 7 or later.
+
+Everything in Plus is included while you're trying it, until a month after Arbor comes out. There's no Windows version yet.
 
 ## Tell me what you think
 
