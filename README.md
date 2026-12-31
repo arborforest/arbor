@@ -44,7 +44,7 @@ Everything in Plus is included while you're trying it, until a month after Arbor
 
 I'm a solo founder, and I don't come from a programming background, although I did consult with friends who do. I just had a problem that I really wanted to fix, and what started off as something I was going to make just for myself turned into this. So if something about it bugs you, or you wish it did something it doesn't, tell me.
 
-You can [post a question or an idea here](https://github.com/arborforest/arbor/issues). Everyone can read those, so please don't post private pictures. If it's private, email me at [arborcuratorapp+support@gmail.com](mailto:arborcuratorapp+support@gmail.com).
+You can [post a question or an idea here](https://github.com/arborforest/arbor/issues). Everyone can read those, so please don't post private pictures. If it's private, email me at [support@arborcurator.com](mailto:support@arborcurator.com).
 
 One more thing: Arbor isn't open source, so you won't find the code here. This page is for questions, ideas and news.
 

@@ -44,7 +44,7 @@ Todo lo de Plus está incluido mientras la pruebas, hasta un mes después de que
 
 Fundé Arbor por mi cuenta y no vengo del mundo de la programación, aunque sí consulté con amistades que saben programar. Simplemente tenía un problema que de verdad quería resolver, y lo que empezó como algo que iba a hacer solo para mí se convirtió en esto. Así que, si algo te molesta o quisieras que hiciera algo que no hace, dímelo.
 
-Puedes [publicar una pregunta o una idea aquí](https://github.com/arborforest/arbor/issues). Cualquiera puede leerlas, así que no publiques imágenes privadas. Si es algo privado, escríbeme a [arborcuratorapp+support@gmail.com](mailto:arborcuratorapp+support@gmail.com).
+Puedes [publicar una pregunta o una idea aquí](https://github.com/arborforest/arbor/issues). Cualquiera puede leerlas, así que no publiques imágenes privadas. Si es algo privado, escríbeme a [support@arborcurator.com](mailto:support@arborcurator.com).
 
 Una cosa más: Arbor no es de código abierto, así que aquí no vas a encontrar el código. Esta página es para preguntas, ideas y novedades.
 
